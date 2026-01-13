@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+passlib[bcrypt]
+python-jose[cryptography]
+sqlalchemy
+pydantic[email]
+bcrypt==4.1.3
+scikit-learn
+pandas
+scipy
